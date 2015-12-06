@@ -1,15 +1,14 @@
-- Install mongodb
-- Install python packages with pip and requirements.txt:
+###Steps
+* Install mongodb
+* Install python packages with pip and requirements.txt. Navigate to folder where is _requirements.txt_ located and do the following command:
 
-Navigate to folder where is _requirements.txt_ located and do the following command:
-`pip install -r requirements.txt`
+   `pip install -r requirements.txt`
 
-- Install js libs with bower and bower.json:
+* Install js libs with bower and bower.json. Navigate to folder where is _bower.json_ located and do the following command:
 
-Navigate to folder where is _bower.json_ located and do the following command:
-`bower install`
+   `bower install`
 
-**If you don't have bower, do the following:**
+###**If you don't have bower, do the following:**
 
 `sudo apt-get update`
 
