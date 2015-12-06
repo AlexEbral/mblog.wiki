@@ -9,9 +9,7 @@ Navigate to folder where is _requirements.txt_ located and do the following comm
 Navigate to folder where is _bower.json_ located and do the following command:
 `bower install`
 
-**If you don't have bower:**
-
-Bower installation:
+**If you don't have bower, do the following:**
 
 `sudo apt-get update`
 
