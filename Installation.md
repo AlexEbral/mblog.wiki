@@ -1,5 +1,5 @@
 ###Steps
-* Install mongodb
+* Install mongodb by following instructions: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 * Install python packages with pip and requirements.txt. Navigate to folder where is _requirements.txt_ located and do the following command:
 
    `pip install -r requirements.txt`
