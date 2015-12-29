@@ -1,3 +1,3 @@
 - Install [docker](https://docs.docker.com/linux/step_one/) and [docker-compose](https://docs.docker.com/compose/install/)
-- Copy dockerfiles from /docker_dev/ folder to the project root
+- Copy all files from /docker_dev/ folder to the project root
 - Run `sudo docker-compose up`
